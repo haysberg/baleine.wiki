@@ -1,5 +1,3 @@
-## Deploy
-
 The `deploy` command is used to pull a container image from a repository and run it with the provided options and command on the selected nodes.
 
 ***
