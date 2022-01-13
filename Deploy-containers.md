@@ -19,11 +19,9 @@ The `deploy` command is used to pull a container image from a repository and run
 > Example : `r2dock deploy --nodes 5 --image ubuntu` will deploy the `ubuntu` image on node fit05.
 > Please note that when passing multiple nodes separated by spaces, you have to use quotes : `r2dock deploy --nodes "5-10 12" --image ubuntu`
 
-* `--bootstrap or -b` with run `rload r2dock` on the nodes, will run `rwait` and THEN will deploy the Docker container you want to deploy.
-> Example : `r2dock deploy --bootstrap --image ubuntu`
-
-* `--ndz` does the same thing as `--bootstrap` but allows you to deploy any image listed in the `rimages` command. It works with aliases.
-> Example : `r2dock deploy --ndz u16-lowlat48 -i ubuntu`
+* `--bootstrap or -b` will run `rload <image>` on the nodes, will run `rwait` and THEN will deploy the Docker container you want to deploy. Deploys r2dock by default. You can specify a different .ndz image if needed.
+> Example : `r2dock deploy --bootstrap --image ubuntu` will deploy r2dock
+> Another example : `r2dock deploy --bootstrap ubuntu-1604 --image ubuntu` will deploy Ubuntu 16.04
 
 * `--command` allows you to override the default command listed in the docker container you are using. A lot of containers run a file like `entrypoint.sh` when the container is launched. By using this option you can override that to make it run the command you want instead.
 > Example : `r2dock deploy -i ubuntu --command ls -al && pwd`
