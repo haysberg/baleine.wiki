@@ -1,1 +1,1 @@
-If you can't find something, feel free to send an email to [teo.hays@inria.fr](mailto:teo.hays@inria.fr) for more info.
+If you can't find something, feel free to open an issue or to send an email to [me@haysberg.io](mailto:me@haysberg.io) for more info.
