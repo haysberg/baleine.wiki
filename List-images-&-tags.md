@@ -6,4 +6,4 @@ You can also use the `list` command to list different versions of an image.
 
 ### Optional arguments
 * `--details or -d` is used if you want details on a specific image.
-> Example : `baleine list -d my-image` will list all the different tags available for a specific image.
+> Example : `baleine list -d my-image` will list all the different tags available for `faraday.repo/my-image`.
